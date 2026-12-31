@@ -1,0 +1,2 @@
+# Graphics revision (procedural)
+Profiled tyres, finer wire spokes, curved fenders, coil springs, additional cooling fins and cylindrical exhaust with header and outlet. Existing bike IDs, prices, gameplay and cloud files unchanged. This is a procedural geometry revision, not imported photorealistic textured assets. Visual/mobile and production build verification pending dependency installation. Local tests: 47 passed; three suites could not load dependencies.
